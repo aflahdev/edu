@@ -5,7 +5,7 @@ window.SITE_CONTENT = {
     "brandInitials": "DN",
     "brandSubtitle": "by aflah.work",
     "brandSubtitleUrl": "https://aflah.work",
-    "defaultQuote": "You never know what you can do till you try.",
+    "defaultQuote": "Eduport JEE R1 study materials,\nPDFs are split by class (Chapter Part 1 = first class notes).",
     "footerDescription": "eduNote - Study materials shared from Eduport JEE R1.",
     "creatorName": "aflah.work",
     "creatorUrl": "https://aflah.work"
