@@ -103,7 +103,7 @@ tailwind.config = {
       activeTopic: 'all',
       searchQuery: '',
       sortBy: 'part',
-      theme: 'light',
+      theme: 'dark',
     };
 
     function applyStaticContent() {
@@ -140,7 +140,7 @@ tailwind.config = {
     }
 
     /*************************************************************************
-     * THEME TOGGLE (Default: Light, persisted in localStorage)
+     * THEME TOGGLE (Default: dark, persisted in localStorage)
      *************************************************************************/
     const SUN_ICON = `<svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m8.66-10h-1M4.34 12h-1m15.07-6.36l-.7.7M6.34 17.66l-.7.7m12.72 0l-.7-.7M6.34 6.34l-.7-.7M12 8a4 4 0 100 8 4 4 0 000-8z"/></svg>`;
     const MOON_ICON = `<svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"/></svg>`;
@@ -164,7 +164,7 @@ tailwind.config = {
     }
 
     function initTheme() {
-      let saved = 'light';
+      let saved = 'dark';
       try {
         const stored = localStorage.getItem('dn_theme');
         if (stored === 'dark' || stored === 'light') saved = stored;
